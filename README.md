@@ -10,7 +10,6 @@ A versão mais recente:
 |---|---|
 | Mac (macOS 11 ou mais novo, Apple Silicon e Intel) | [Manda-mac.dmg](https://github.com/allbdev/manda-releases/releases/latest/download/Manda-mac.dmg) |
 | Windows 10 e 11 (em teste) | [Manda-windows-setup.exe](https://github.com/allbdev/manda-releases/releases/latest/download/Manda-windows-setup.exe) |
-| Android 8 ou mais novo | [Manda-android.apk](https://github.com/allbdev/manda-releases/releases/latest/download/Manda-android.apk) |
 
 Versões anteriores e as notas de cada uma estão em [Releases](https://github.com/allbdev/manda-releases/releases). O passo a passo da instalação está em [manda.app.br/baixar](https://manda.app.br/baixar).
 
